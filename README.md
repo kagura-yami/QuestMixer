@@ -1,8 +1,10 @@
 ![QuestMixer · 在 Quest 3 上为不同应用单独调音量](docs/images/hero.png)
 
-# QuestMixer · 独立音量
+# QuestMixer · Quest 3 的音量合成器
 
-**听歌时听不清队友？** 把头显上的网易云音乐调到 10%，保留 Virtual Desktop 的串流音量。戴着头显就能调，游戏里的朋友不用等你切回电脑。
+**按一颗音量键，调头显总音量。两颗一起按住半秒，调单个应用。**
+
+QuestMixer 在头显上自动识别可调节的应用，把各自的音量滑块放在同一个小窗里。音乐、视频、PC 串流同时播放时，拖动哪一条，就只改变那一路。小窗收起后，各应用的音量设置会保留。
 
 [下载 4.2.2 测试版](https://github.com/kagura-yami/QuestMixer/releases/tag/v4.2.2)　·　[首次使用与权限说明](使用说明.md)　·　[构建与测试](docs/development.md)　·　[反馈问题](https://github.com/kagura-yami/QuestMixer/issues)
 
