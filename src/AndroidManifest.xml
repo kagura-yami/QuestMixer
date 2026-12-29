@@ -1,0 +1,23 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.questmixer" android:versionCode="19" android:versionName="4.2.2">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="34" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <queries><intent><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent></queries>
+    <application android:label="独立音量" android:icon="@drawable/icon" android:allowBackup="false" android:resizeableActivity="true" android:theme="@style/GlassTheme">
+        <receiver android:name=".AfterBoot" android:exported="false">
+            <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED" /></intent-filter>
+        </receiver>
+        <service android:name=".StartMixer" android:exported="true" android:foregroundServiceType="shortService" android:permission="android.permission.DUMP" />
+        <activity android:name=".QuickMixer" android:exported="true" android:permission="android.permission.DUMP" android:taskAffinity="local.questmixer.quick" android:launchMode="singleTask" android:excludeFromRecents="true" android:autoRemoveFromRecents="true">
+            <layout android:defaultWidth="264dp" android:defaultHeight="92dp" android:minWidth="224dp" android:minHeight="44dp" android:gravity="top|right" />
+        </activity>
+        <activity android:name=".Mixer" android:exported="true" android:launchMode="singleTask" android:excludeFromRecents="true" android:autoRemoveFromRecents="true">
+            <layout android:defaultWidth="484dp" android:defaultHeight="578dp" android:minWidth="356dp" android:minHeight="344dp" />
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+    </application>
+</manifest>
